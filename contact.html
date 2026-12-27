@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | ALAAVISION</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --rose: #B2727A;
+            --burgundy: #6B1F3C;
+            --beige: #E8DCD2;
+            --ivory: #FAF8F4;
+            --sage: #879080;
+            --charcoal: #292725;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: var(--ivory);
+            color: var(--charcoal);
+            font-family: 'Poppins', sans-serif;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        header {
+            width: 100%;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--beige);
+        }
+
+        .logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--burgundy);
+            letter-spacing: 2px;
+        }
+
+        nav {
+            display: flex;
+            gap: 28px;
+        }
+
+        nav a {
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: var(--rose);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 90px 20px 65px;
+        }
+
+        .eyebrow {
+            color: var(--rose);
+            font-size: 12px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(48px, 7vw, 76px);
+            font-weight: 500;
+            color: var(--burgundy);
+            margin: 15px 0;
+        }
+
+        .hero p {
+            max-width: 550px;
+            margin: auto;
+            font-size: 14px;
+            line-height: 1.9;
+            color: #77716D;
+        }
+
+        .contact-section {
+            max-width: 1100px;
+            margin: 0 auto 100px;
+            padding: 0 25px;
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 55px;
+        }
+
+        .contact-info {
+            background: var(--beige);
+            padding: 45px 35px;
+        }
+
+        .contact-info h2,
+        .contact-form h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 38px;
+            color: var(--burgundy);
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .contact-info > p {
+            font-size: 13px;
+            line-height: 1.9;
+            color: #655D59;
+            margin-bottom: 35px;
+        }
+
+        .info-item {
+            margin-bottom: 25px;
+        }
+
+        .info-item h3 {
+            color: var(--burgundy);
+            font-size: 12px;
+            letter-spacing: 1px;
+            margin-bottom: 7px;
+        }
+
+        .info-item a,
+        .info-item p {
+            font-size: 13px;
+            color: var(--charcoal);
+            overflow-wrap: anywhere;
+        }
+
+        .info-item a:hover {
+            color: var(--rose);
+        }
+
+        .contact-form {
+            padding: 35px 10px;
+        }
+
+        .contact-form > p {
+            font-size: 13px;
+            color: #77716D;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 12px;
+            margin-bottom: 8px;
+            color: var(--charcoal);
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid var(--beige);
+            background: transparent;
+            font-family: 'Poppins', sans-serif;
+            font-size: 13px;
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: var(--rose);
+        }
+
+        .form-group textarea {
+            height: 130px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            background: var(--burgundy);
+            color: white;
+            border: none;
+            padding: 15px 32px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 12px;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: var(--rose);
+        }
+
+        footer {
+            background: var(--charcoal);
+            color: var(--ivory);
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        .footer-logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 28px;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+        }
+
+        footer p {
+            font-size: 11px;
+            color: #C9C1BC;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .contact-section {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .contact-form {
+                padding: 25px 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">ALAAVISION.</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <span class="eyebrow">GET IN TOUCH</span>
+        <h1>Let's Start a Conversation.</h1>
+        <p>
+            Have a creative idea or a project in mind?
+            I would love to hear from you. Let's connect
+            and bring creative ideas to life.
+        </p>
+    </section>
+
+    <main class="contact-section">
+
+        <div class="contact-info">
+            <h2>Contact Details</h2>
+
+            <p>
+                Feel free to reach out for creative projects,
+                collaborations, or any enquiries.
+            </p>
+
+            <div class="info-item">
+                <h3>EMAIL</h3>
+                <a href="mailto:hello@alaavision.com">
+                    hello@alaavision.com
+                </a>
+            </div>
+
+            <div class="info-item">
+                <h3>INSTAGRAM</h3>
+                <a href="https://www.instagram.com/alaavision/"
+                   target="_blank" rel="noopener noreferrer">
+                    @alaavision
+                </a>
+            </div>
+
+            <div class="info-item">
+                <h3>LOCATION</h3>
+                <p>Bahrain</p>
+            </div>
+
+            <div class="info-item">
+                <h3>BRAND</h3>
+                <p>ALAAVISION — Beyond Creativity.</p>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h2>Send a Message</h2>
+
+            <p>
+                Fill in the details below to get in touch.
+            </p>
+
+            <form id="contactForm">
+
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name"
+                           placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email"
+                           placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject"
+                           placeholder="What is this about?" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message"
+                              placeholder="Write your message here..."
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    SEND MESSAGE
+                </button>
+
+            </form>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="footer-logo">ALAAVISION.</div>
+        <p>BEYOND CREATIVITY.</p>
+        <p>© <span id="year"></span> ALAAVISION. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+        document.getElementById("contactForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const name = document.getElementById("name").value;
+            const email = document.getElementById("email").value;
+            const subject = document.getElementById("subject").value;
+            const message = document.getElementById("message").value;
+
+            const body =
+                "Name: " + name +
+                "\nEmail: " + email +
+                "\n\n" + message;
+
+            const mailtoLink =
+                "mailto:hello@alaavision.com" +
+                "?subject=" + encodeURIComponent(subject) +
+                "&body=" + encodeURIComponent(body);
+
+            window.location.href = mailtoLink;
+        });
+    </script>
+
+</body>
+</html>

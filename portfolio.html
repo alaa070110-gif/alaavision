@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio | ALAAVISION</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .portfolio-hero {
+            background: var(--beige);
+            padding: 100px 0 85px;
+        }
+
+        .portfolio-hero h1 {
+            font: 500 clamp(65px, 9vw, 100px)/.95 var(--serif);
+            color: var(--burgundy);
+            margin: 20px 0;
+        }
+
+        .portfolio-hero h1 em {
+            color: var(--rose);
+        }
+
+        .portfolio-hero p:last-child {
+            max-width: 550px;
+            font-size: 13px;
+            line-height: 2;
+            color: #746b65;
+        }
+
+        .portfolio-section {
+            padding: 90px 0 110px;
+        }
+
+        .portfolio-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 20px;
+            margin-bottom: 45px;
+        }
+
+        .portfolio-heading h2 {
+            font: 500 clamp(40px, 5vw, 55px) var(--serif);
+            color: var(--burgundy);
+            margin-top: 12px;
+        }
+
+        .portfolio-heading p {
+            font-size: 11px;
+            color: #746b65;
+            letter-spacing: 1px;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 45px 25px;
+        }
+
+        .portfolio-item {
+            min-width: 0;
+        }
+
+        .portfolio-visual {
+            min-height: 330px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            transition: .3s;
+        }
+
+        .portfolio-item:hover .portfolio-visual {
+            transform: translateY(-5px);
+        }
+
+        .portfolio-visual span {
+            color: white;
+            font-size: 12px;
+            letter-spacing: 4px;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .visual-osra {
+            background: linear-gradient(135deg, #879080, #292725);
+        }
+
+        .visual-film {
+            background: linear-gradient(135deg, #6B1F3C, #292725);
+        }
+
+        .visual-photo {
+            background: linear-gradient(135deg, #B2727A, #E8DCD2);
+        }
+
+        .portfolio-item h3 {
+            font: 600 30px var(--serif);
+            color: var(--burgundy);
+            margin: 18px 0 8px;
+        }
+
+        .portfolio-item .category {
+            color: var(--rose);
+            font-size: 10px;
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+
+        .portfolio-item .description {
+            color: #746b65;
+            font-size: 12px;
+            line-height: 2;
+            margin-top: 12px;
+            max-width: 500px;
+        }
+
+        .portfolio-note {
+            background: #F0E9E3;
+            padding: 45px;
+            margin-top: 85px;
+            text-align: center;
+        }
+
+        .portfolio-note h2 {
+            font: 500 42px var(--serif);
+            color: var(--burgundy);
+            margin-bottom: 15px;
+        }
+
+        .portfolio-note p {
+            font-size: 12px;
+            line-height: 2;
+            color: #746b65;
+        }
+
+        @media(max-width: 650px) {
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .portfolio-heading {
+                align-items: start;
+                flex-direction: column;
+            }
+
+            .portfolio-visual {
+                min-height: 250px;
+            }
+
+            .portfolio-note {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <a class="brand" href="index.html">
+            <svg viewBox="0 0 64 48" aria-hidden="true">
+                <path d="M5 40 21 7l15 33M12 26h18M30 40 45 7l14 33M37 26h15"/>
+                <rect x="23" y="14" width="18" height="14" rx="3"/>
+                <circle cx="32" cy="21" r="4.2" class="lens"/>
+            </svg>
+            <span>ALAA<span class="rose">VISION</span></span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+            <i></i><i></i><i></i>
+        </button>
+
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a class="active" href="portfolio.html">Portfolio</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a class="talk" href="contact.html">LET'S TALK ↗</a>
+
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="portfolio-hero">
+            <div class="wrap">
+
+                <p class="eyebrow">02 / MY CREATIVE WORK</p>
+
+                <h1>Creative<br><em>Journey.</em></h1>
+
+                <p>
+                    A collection of creative projects that reflect my
+                    learning, interests and passion for digital media.
+                    Each project represents a different way of expressing ideas.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="portfolio-section wrap">
+
+            <div class="portfolio-heading">
+                <div>
+                    <p class="eyebrow">A COLLECTION OF IDEAS</p>
+                    <h2>My Portfolio</h2>
+                </div>
+
+                <p>DESIGN · FILM · PHOTOGRAPHY</p>
+            </div>
+
+            <div class="portfolio-grid">
+
+                <!-- Project 1 -->
+                <article class="portfolio-item">
+
+                    <div class="portfolio-visual visual-osra">
+                        <span>WEB DESIGN</span>
+                    </div>
+
+                    <p class="category">01 / WEBSITE DESIGN</p>
+
+                    <h3>Al Osra Supermarket</h3>
+
+                    <p class="description">
+                        A homepage design concept for Al Osra Supermarket,
+                        focusing on clear navigation, product categories
+                        and a simple shopping experience.
+                    </p>
+
+                </article>
+
+                <!-- Project 2 -->
+                <article class="portfolio-item">
+
+                    <div class="portfolio-visual visual-film">
+                        <span>VIDEO PRODUCTION</span>
+                    </div>
+
+                    <p class="category">02 / SHORT FILM</p>
+
+                    <h3>WM6006 Short Film</h3>
+
+                    <p class="description">
+                        A group filmmaking project where I contributed
+                        through acting and assisting with directing,
+                        while working with the team on the creative process.
+                    </p>
+
+                </article>
+
+                <!-- Project 3 -->
+                <article class="portfolio-item">
+
+                    <div class="portfolio-visual visual-photo">
+                        <span>PHOTOGRAPHY</span>
+                    </div>
+
+                    <p class="category">03 / VISUAL STORYTELLING</p>
+
+                    <h3>Photography Projects</h3>
+
+                    <p class="description">
+                        Exploring photography through composition,
+                        lighting, camera techniques and creative
+                        visual storytelling.
+                    </p>
+
+                </article>
+
+            </div>
+
+            <!-- Closing Message -->
+            <div class="portfolio-note">
+
+                <p class="eyebrow">MORE TO COME</p>
+
+                <h2>Every project is a new story.</h2>
+
+                <p>
+                    My portfolio will continue to grow as I explore
+                    new ideas, develop my skills and create more work.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <a class="footer-brand" href="index.html">
+            ALAA<span>VISION</span>
+        </a>
+
+        <p>BEYOND CREATIVITY.</p>
+
+        <small>
+            © <span id="year"></span> ALAAVISION. ALL RIGHTS RESERVED.
+        </small>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

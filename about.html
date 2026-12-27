@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Me | ALAAVISION</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .about-hero {
+            padding: 100px 0 80px;
+            background: var(--beige);
+        }
+
+        .about-hero h1 {
+            font: 500 clamp(65px, 9vw, 100px)/.9 var(--serif);
+            color: var(--burgundy);
+            margin: 20px 0;
+        }
+
+        .about-hero h1 em {
+            color: var(--rose);
+        }
+
+        .about-intro {
+            max-width: 650px;
+            color: #746b65;
+            font-size: 13px;
+            line-height: 2.1;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+            padding-top: 100px;
+            padding-bottom: 100px;
+            align-items: center;
+        }
+
+        .about-content h2,
+        .skills-section h2 {
+            font: 500 clamp(42px, 5vw, 60px)/1 var(--serif);
+            color: var(--burgundy);
+            margin: 15px 0 25px;
+        }
+
+        .about-content p {
+            color: #746b65;
+            font-size: 12px;
+            line-height: 2.2;
+            margin-bottom: 18px;
+        }
+
+        .about-art {
+            min-height: 350px;
+            background: var(--beige);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-art .big-letters {
+            font: 600 130px var(--serif);
+            color: var(--burgundy);
+            opacity: .9;
+        }
+
+        .about-art .small-note {
+            position: absolute;
+            bottom: 25px;
+            right: 25px;
+            color: var(--burgundy);
+            font-size: 9px;
+            letter-spacing: 3px;
+        }
+
+        .skills-section {
+            background: #F0E9E3;
+            padding: 90px 0;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-top: 40px;
+        }
+
+        .skill-card {
+            background: var(--ivory);
+            padding: 30px;
+            border-bottom: 2px solid var(--rose);
+        }
+
+        .skill-card span {
+            color: var(--rose);
+            font-size: 10px;
+            letter-spacing: 2px;
+        }
+
+        .skill-card h3 {
+            font: 600 27px var(--serif);
+            color: var(--burgundy);
+            margin: 12px 0;
+        }
+
+        .skill-card p {
+            color: #746b65;
+            font-size: 11px;
+            line-height: 1.9;
+        }
+
+        .about-quote {
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .about-quote h2 {
+            font: 500 clamp(38px, 5vw, 58px)/1.1 var(--serif);
+            color: var(--burgundy);
+            max-width: 750px;
+            margin: 20px auto;
+        }
+
+        .about-quote h2 em {
+            color: var(--rose);
+        }
+
+        @media(max-width: 650px) {
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-art {
+                min-height: 260px;
+            }
+
+            .about-art .big-letters {
+                font-size: 100px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <a class="brand" href="index.html">
+            <svg viewBox="0 0 64 48" aria-hidden="true">
+                <path d="M5 40 21 7l15 33M12 26h18M30 40 45 7l14 33M37 26h15"/>
+                <rect x="23" y="14" width="18" height="14" rx="3"/>
+                <circle cx="32" cy="21" r="4.2" class="lens"/>
+            </svg>
+            <span>ALAA<span class="rose">VISION</span></span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+            <i></i><i></i><i></i>
+        </button>
+
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a class="active" href="about.html">About Me</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a class="talk" href="contact.html">LET'S TALK ↗</a>
+
+    </header>
+
+    <main>
+
+        <!-- About Hero -->
+        <section class="about-hero">
+            <div class="wrap">
+
+                <p class="eyebrow">01 / GET TO KNOW ME</p>
+
+                <h1>Hello, I'm<br><em>A Creative Mind.</em></h1>
+
+                <p class="about-intro">
+                    Welcome to my creative space. I am a Web Media student
+                    who enjoys exploring ideas and turning them into
+                    meaningful visual experiences.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- About Content -->
+        <section class="about-content wrap">
+
+            <div>
+                <p class="eyebrow">02 / MY STORY</p>
+
+                <h2>A little about<br>my creative <em>journey.</em></h2>
+
+                <p>
+                    My interest in creativity comes from the way images,
+                    colours, videos and designs can communicate ideas
+                    and tell stories.
+                </p>
+
+                <p>
+                    As a Web Media student, I explore different areas
+                    of digital media, including website design,
+                    photography, video production and graphic design.
+                </p>
+
+                <p>
+                    I enjoy learning new skills, experimenting with
+                    creative concepts and developing my own visual style.
+                    Every project is an opportunity to learn, improve
+                    and express an idea in a different way.
+                </p>
+            </div>
+
+            <div class="about-art">
+                <div class="big-letters">AV.</div>
+                <p class="small-note">CREATIVITY · VISION · DESIGN</p>
+            </div>
+
+        </section>
+
+        <!-- Skills -->
+        <section class="skills-section">
+
+            <div class="wrap">
+
+                <p class="eyebrow">03 / WHAT I LOVE</p>
+
+                <h2>My creative<br><em>interests.</em></h2>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <span>01</span>
+                        <h3>Web Design</h3>
+                        <p>
+                            Creating attractive and user-friendly
+                            website layouts and digital experiences.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <span>02</span>
+                        <h3>Photography</h3>
+                        <p>
+                            Exploring composition, lighting and
+                            capturing meaningful moments through images.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <span>03</span>
+                        <h3>Video Production</h3>
+                        <p>
+                            Bringing stories to life through filming,
+                            acting, editing and visual storytelling.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <span>04</span>
+                        <h3>Graphic Design</h3>
+                        <p>
+                            Experimenting with colours, typography
+                            and visual elements to communicate ideas.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Quote -->
+        <section class="about-quote">
+
+            <p class="eyebrow">04 / MY CREATIVE PHILOSOPHY</p>
+
+            <h2>
+                Every idea has a story.
+                Every story deserves a
+                <em>creative vision.</em>
+            </h2>
+
+            <a class="btn" href="portfolio.html">EXPLORE MY WORK ↗</a>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <a class="footer-brand" href="index.html">
+            ALAA<span>VISION</span>
+        </a>
+
+        <p>BEYOND CREATIVITY.</p>
+
+        <small>
+            © <span id="year"></span> ALAAVISION. ALL RIGHTS RESERVED.
+        </small>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
